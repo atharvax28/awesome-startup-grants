@@ -8,7 +8,7 @@ Every table is ordered from highest to lowest value; countries are alphabetical.
 
 ## How this list is filtered
 
-1. **Primary source or it does not get a main-table row.** Aggregator sites (fundsforngos, startupgrantsindia, DevelopmentAid, "top 50 grants" blogs) were used only to discover leads, then checked against the funder's own page. Rows that could only be confirmed via an aggregator, or whose ceiling the funder does not state, sit in the [Watchlist](#watchlist-single-source-or-unconfirmed).
+1. **Primary source or it does not get a main-table row.** Aggregator sites (fundsforngos, startupgrantsindia, DevelopmentAid, "top 50 grants" blogs) were used only to discover leads, then checked against the funder's own page. Rows that could only be confirmed via an aggregator, or whose ceiling the funder does not state, are left out.
 2. **Status is dated.** Many "apply now" pages are stale. Each row carries a status as of the verified date.
 3. **Eligibility is stated bluntly.** The most common SEO lie is listing a program as open to "startups" when it needs a US owner, an EU entity, a PhD, or an age under 22. Those caveats are in the row.
 4. **Grants first.** Equity-linked, debt, fund-of-funds, credits and visas are labelled so you do not confuse them with grants.
@@ -93,9 +93,6 @@ Every table is ordered from highest to lowest value; countries are alphabetical.
   - [Uruguay](#uruguay)
   - [Uzbekistan](#uzbekistan)
   - [Vietnam](#vietnam)
-- [Hidden gems](#hidden-gems)
-- [Traps: things SEO sites get wrong](#traps-things-seo-sites-get-wrong)
-- [Watchlist (single-source or unconfirmed)](#watchlist-single-source-or-unconfirmed)
 - [Checked, nothing reliable](#checked-nothing-reliable)
 - [Application hygiene](#application-hygiene)
 
@@ -231,7 +228,7 @@ Grants for foreign-run companies are city-specific and rarely open to a company 
 | [Shenzhen Innovation & Entrepreneurship International Competition](https://www.sz.gov.cn/en_szgov/news/latest/content/post_12492151.html) | RMB 1.5M (first prize, 9th edition 2025): RMB 500K cash plus the rest as start-up funding | `G` | Overseas teams or individuals with owned IP who have **not** registered an entity in Shenzhen. The start-up portion is paid only after you set up a qualifying entity there. The 10th-edition (2026) notice was not found on an official site, so confirm terms. `P` | Annual. Overseas regional rounds close around Aug to Sep |
 | [Cyberport Incubation Programme (Hong Kong SAR)](https://www.cyberport.hk/en/entrepreneurship/cyberport_incubation_programme/) | HK$500K (HK$480K funding + HK$20K learning credits) plus HK$200K rent subsidy | `G` | Hong Kong company under 7 years old, founders hold 51%+, one founder or local employee physically in Hong Kong. Founders can be foreign. Digital tech only. `P` | Batch-based intake. Check the page |
 
-Mainland China's WFOE route and sector "negative list" matter before any of this. Single-source Shanghai and Shenzhen subsidy leads are in the Watchlist.
+Mainland China's WFOE route and sector "negative list" matter before any of this.
 
 ### Colombia
 
@@ -365,7 +362,7 @@ Start here. Most of these are listed in the DPIIT [Startup Schemes Playbook, Jun
 | [Gujarat i-Hub: Startup Srujan Seed Support (S4)](https://ihubgujarat.in/srujan) | Rs 10 lakh (range Rs 2.5 lakh to 10 lakh) | `G` | Moves a startup from proof of concept to product and market stage. Gujarat government initiative under SSIP 2.0; check the page for state-residency rules. i-Hub also offers [piloting support](https://ihubgujarat.in/piloting-support) of up to Rs 10 lakh. `P` | Check page |
 | Karnataka ELEVATE (Aspire, Shakti, Unnati, general) | Rs 50 lakh | `G` | Four tracks ran together in the 25th call (applications opened 25 May 2026); 196 startups selected across the four. Equity-free. `P` | Annual |
 
-More state programs (Karnataka Government First, Andhra Pradesh, Kerala) are single-source and sit in the [Watchlist](#watchlist-single-source-or-unconfirmed).
+More state programs (Karnataka Government First, Andhra Pradesh, Kerala) are single-source and are left out.
 
 #### Corporates and foundations
 
@@ -381,7 +378,7 @@ Honest summary: **there is no large, standing, open-application grant from Tata 
 | [Wadhwani Liftoff](https://wadhwanifoundation.org) | Wadhwani Foundation via partner incubators | Credits (banners cite $150K startup credits) | `Cr` | Free 12-week programme run through partner TBIs and AICs. Not cash. `P` | Per-partner |
 | Tata Innovation Fellowship | DBT (named for Tata) | Fellowship plus research grant | `G` | **Individual life-science researchers under 55.** Not a startup program. `P` | Annual |
 
-Not grants, but worth knowing: Mahindra Last Mile Mobility won the Earthshot Prize 2026 (GBP 1 million) as a corporate winner, and the old "Mahindra Rise Prize" ($1M) dates from 2014 and is not an open program. The practical Mahindra route (AIC Mahindra e-Hub at Mahindra University) is single-source and sits in the Watchlist.
+Not grants, but worth knowing: Mahindra Last Mile Mobility won the Earthshot Prize 2026 (GBP 1 million) as a corporate winner, and the old "Mahindra Rise Prize" ($1M) dates from 2014 and is not an open program.
 
 #### Bilateral calls (DST / TDB)
 
@@ -531,7 +528,7 @@ The residence route for foreign founders is the strongest part.
 
 ### Portugal
 
-Portugal's strength is residence routes. The grants I could confirm do not state amounts, so they are in the Watchlist.
+Portugal's strength is residence routes. The grants I could confirm do not state amounts, so they are left out.
 
 | Program | Up to | Type | The catch | Status |
 |---|---|---|---|---|
@@ -692,91 +689,6 @@ Federal startup grants go to US-owned companies. For an Indian founder the usefu
 | [NATIF innovative startup support](https://www.natif.gov.vn/tin-tuc/tin-hoat-dong/dinh-huong-tai-tro-ho-tro-doi-moi-sang-tao-nam-2027) | VND 3 billion over up to 24 months (up to 50% of cost in the 2026 AI call) | `G` | Eligibility is framed as Vietnamese enterprises and organisations, so a Vietnam-registered company. Whether foreign ownership qualifies is not stated. `P` | Annual. 2027 funding directions published |
 
 ---
-
-## Hidden gems
-
-Rarely ranked by SEO, often under-applied, and genuinely competitive on odds.
-
-1. **Defence and space tracks**: iDEX SPARK (Rs 1.5 crore), DRDO TDF (Rs 10 crore), ADITI (Rs 25 crore), IN-SPACe Seed Fund (Rs 1 crore). Defence and space money is mostly invisible to generic startup blogs.
-2. **DST/TDB bilateral calls**: India-Israel I4F (up to USD 5M), India-Finland, India-Sweden. Co-funded by two governments and barely advertised.
-3. **Ministry-niche grants**: S&T-PRISM (Mines, Rs 2 crore), GREAT (Textiles, Rs 50 lakh), DCIS (Telecom, Rs 50 lakh), RKVY (Agri, up to Rs 25 lakh).
-4. **Open Technology Fund and NLnet**: USD 900K and EUR 50K respectively, open to any nationality, with no company needed for NLnet.
-5. **K-Startup Grand Challenge and Start-Up Chile**: the two national programs most designed for foreign founders.
-6. **Gates Grand Challenges** accept for-profit companies globally, not just NGOs.
-7. **Karnataka ELEVATE NxT** took 983 applications from across India, but winners must register in Karnataka.
-8. **Emergent Ventures India**: no deadline, decisions are quick, and the cohort lists show hardware, biotech, and open-source builders.
-9. **Qualcomm Design in India**: cash and prototype grants for Indian hardware startups, almost never mentioned by startup-grant blogs.
-10. **DST NIDHI centres**: each PRAYAS or SSP centre runs its own intake, so competition per centre is far lower than the national scheme names suggest.
-11. **Tax credits and verification grants nobody lists**: Netherlands WBSO (50% credit for starters), Sweden's Almi Verification Grant (SEK 100K), Finland's Business Finland Young Innovative Companies (EUR 1M over three phases).
-12. **France i-Lab**: EUR 600K subsidy for innovative-tech company creation, open to individuals who have not yet incorporated. The 2026 to 2027 call is open until 28 Jan 2027.
-13. **Mitacs Accelerate (Canada)**: CAD 15K research awards where the partner pays half, a cheap way to put a university team on your R&D.
-14. **State startup policies in India**: Uttar Pradesh (Rs 15 lakh seed, up to Rs 5 crore matching), Tamil Nadu TANSEED (Rs 10 to 15 lakh) and Gujarat i-Hub (Rs 10 lakh) get far less attention than Karnataka or Kerala.
-
-## Traps: things SEO sites get wrong
-
-| Claim you will see | Reality |
-|---|---|
-| "Google Black / Latino / Women Founders Fund: apply now" | The Founders Funds pages now speak in the past tense ("provided", "awarded"). Retired. Use the India Accelerator instead. |
-| "Mahindra Rise Prize, USD 1 million" | A 2014 launch. Not an open program. |
-| "Tata Transformation Prize for startups" | For individual doctorate-holding researchers in India. |
-| "Samsung Solve for Tomorrow for startups" | Ages 14 to 22. |
-| "SISFS apply now" | Window for new startup applications reported closed 31 May 2026. |
-| "SAMRIDH Rs 40 lakh" | Reported concluded 31 Jan 2026. |
-| "EIC Accelerator for global startups" | Needs an EU or associated-country entity. |
-| "SBIR for any startup" | At least 51% US citizen or PR ownership (NSF). |
-| "AWS up to USD 200K for all" | The top tier needs a provider Org ID. |
-| "AWS Generative AI Accelerator: apply, USD 1M" | The current page describes it as invite-only. |
-| "Hub71: AED 750K free money" | Cash is exchanged for equity through a SAFE. Not a grant. |
-| "Ireland Pre-Seed Start Fund grant" | It is a convertible loan note. |
-| "Canada Start-up Visa: apply now" | Paused. Commitment certificates stopped after 31 Dec 2025. |
-| "Startup SG grant for foreign founders" | Citizen or PR (Founder) with 51% SC/PR shareholding. |
-| "Thiel Fellowship USD 100K" | Now USD 250K over two years, for age 22 or under with no degree. |
-| "Meta Llama grants for startups" | Impact Grants go to organisations, and the last open call closed Dec 2024. |
-| "Fund of Funds gives you money" | It funds VC funds. You pitch the fund. |
-| "RDI Scheme is a grant" | It is concessional capital with conditions on IP and control. |
-| "Accelerating Commercialisation grant, Australia" | Closed 9 May 2023. See the Industry Growth Program instead. |
-
-## Watchlist (single-source or unconfirmed)
-
-Reported by an aggregator or one outlet only, or the funder's page does not state a ceiling. Verify with the funder before spending time.
-
-- **Shenzhen 10th International Competition (2026):** RMB 500K / 250K / 150K prizes plus up to RMB 1M subsidy reported by a press release; the 9th edition is the verified one above.
-- **Shanghai first-startup subsidy:** RMB 8,000 one-off reported in a secondary funding guide; says foreign ownership alone does not establish eligibility.
-- **Grand Challenges Canada, Stars in Global Health:** seed funding for innovators in low- and middle-income countries including India, reported at CAD 150K to 250K. No open call found on the program page.
-- **Sovereign Tech Agency (Germany):** Fellowship (freelance route open worldwide, closed 6 Apr 2026), Standards pilot (worldwide, ended 19 May 2026), EU Sovereign Tech Fund pilot. Amounts not stated in the pages found.
-- **Ethereum Foundation Ecosystem Support Program:** open to anyone for open-source work, but the Open Rounds, RFP and Wishlist pages show nothing active on 9 Dec 2026. No ceiling stated.
-- **Anthropic startup program:** credits, amount unpublished; reported as not requiring VC backing. [claude.com/programs/startups](https://claude.com/programs/startups)
-- **SAMRIDH (MeitY):** Rs 40 lakh matching grant, reported concluded 31 Jan 2026; watch for a successor.
-- **Karnataka Government First:** Rs 25 lakh to 100 startups to pilot with state departments, run by KITS; newly approved Sep 2026.
-- **Ratan Tata Innovation Hub, Andhra Pradesh:** Rs 30 lakh; check each programme for state-residency rules. [rtih.co.in](https://rtih.co.in)
-- **Kerala Startup Mission:** Rs 15 lakh (Scaleup) down to Rs 3 lakh (Idea), milestone tranches, Kerala-registered startups. [startupmission.kerala.gov.in](https://startupmission.kerala.gov.in)
-- **HDFC Parivartan StartUp Grants:** Rs 10 lakh per award for Indian-citizen social-impact ventures. No administrator confirmed.
-- **AIC Mahindra e-Hub (Mahindra University):** the practical Mahindra route to SISFS (Rs 20 lakh + Rs 50 lakh). JumpStart 2.0 pre-incubation closed 20 Nov 2026.
-- **Dubai RDI Grant Initiative:** research project funding aimed at Dubai universities and research institutions; third round in preparation. [dubairdi.ae](https://www.dubairdi.ae)
-- **Sheraa (Sharjah):** AED 500K Access Sharjah Challenge, equity-free; figures from a secondary deck. [sheraa.ae](https://sheraa.ae)
-- ICMR First in the World Challenge Grant 2026, up to Rs 8 crore, reported close 30 Nov 2026.
-- MIDC Innovation Grand Challenge (Maharashtra), Rs 2 crore prize pool, reported close 30 Sep 2026.
-- IIT Madras TechPioneer Grant, up to Rs 5 lakh pre-incubation, reported close 10 Sep 2026.
-- DST-iTBI Ignition Grant, up to Rs 10 lakh, reported close 30 Apr 2026.
-- Villgro MAP-Health and Schaeffler Social Innovator Fellowship (rolling).
-- Build with Gemini XPRIZE, closed 17 Aug 2026.
-- **United Arab Emirates, Hub71 / ADIO proof-of-concept grants:** cash grants of up to AED 100,000 for Hub71 startups, from the 2021 impact report; confirm current terms with Hub71.
-- **China, Beijing Zhongguancun and Hangzhou talent subsidies:** one-off CNY 100,000 per enterprise registered by foreign talent through an overseas-talent park (Beijing, 2021 policy page); Hangzhou Binjiang 5050 project reported up to CNY 1M in startup grants (2024). Both are dated and district-specific. [Beijing](https://english.beijing.gov.cn/specials/talent/policy/MoreTalentPolicies/202107/t20210705_2428643.html), [Hangzhou](https://www.ehangzhou.gov.cn/2024-05/27/c_289681.htm)
-- **India, Maharashtra MSInS:** women-led startup grants of Rs 1 lakh to 25 lakh, district-level seed of Rs 1 lakh, and Rs 5 to 10 lakh loans under the 2025 policy; figures come from a garbled flyer. [msins.in](https://msins.in)
-- **India, Telangana T-Fund (T-Hub):** Rs 25 lakh to Rs 1 crore for early-stage tech startups; instrument (grant or equity) not stated on the page found. [t-hub.co](https://www.t-hub.co/government)
-- **India, MeitY TIDE 2.0:** Entrepreneur-in-Residence up to Rs 4 lakh, prototype grants up to Rs 7 lakh and up to Rs 40 lakh investment through 51 incubators; the administrative approval dates from 2019 for five years, so confirm it is still running. [msh.meity.gov.in](https://msh.meity.gov.in/assets/Administrative%20Approval_TIDE%202.0.pdf)
-- **India, BIRAC SEED and LEAP:** SEED up to Rs 30 lakh per startup, LEAP up to Rs 1 crore as equity-linked investment, per the June 2026 [Startup India playbook](https://www.startupindia.gov.in/content/dam/startupindia/homebanners/Startup-Schemes-Playbook-June-2026.pdf), not BIRAC's own page.
-- **New Zealand, Callaghan Innovation Student Grants:** co-funding for a business hosting a student or graduate on R&D (Experience, Fellowship and Career grants). Amounts per grant not stated in the pages found. [callaghaninnovation.govt.nz](https://www.callaghaninnovation.govt.nz)
-- **Netherlands, RVO Proof-of-concept Funding for innovative startups:** programme costs of EUR 50K to 450K; the subsidy share and instrument are not clear in the page found. [english.rvo.nl](https://english.rvo.nl/subsidies-financing/proof-concept-funding/conditions/innovative-startups)
-- **Japan, NEDO pre-startup programme (NEP):** JPY 250K per month for 12 months (up to JPY 3M) for individuals; eligibility for foreign nationals not stated. [nedo.go.jp](https://www.nedo.go.jp/english/activities/activities_ZZJP_100250.html)
-- **United Kingdom, Invest NI Grant for R&D:** no stated cap, Invest NI clients only, manufacturing or export-service firms with turnover over GBP 250K. [investni.com](https://www.investni.com/support-for-business/research-and-development-support/grant-for-research-and-development)
-- **Switzerland, Venture Kick:** staged pre-seed funding reported at up to CHF 150K (CHF 10K, 50K, 100K or 150K by stage, with conflicting figures in one source). 24% of teams are all-foreign. Confirm tiers at [venturekick.ch](https://www.venturekick.ch).
-- **Singapore, Startup SG Tech:** Proof-of-Concept up to SGD 250K and Proof-of-Value up to SGD 500K, from an older IMDA page; the current [FAQ](https://www.startupsg.gov.sg/programmes/4897/startup-sg-tech/frequently-asked-questions) states a 10-year age limit, Pte Ltd and 30% local shareholding, and lets overseas-registered companies apply if IP is assigned to the Singapore entity.
-- **Slovenia, [Slovene Enterprise Fund P2 startup incentive](https://www.startup.si/en-us/for-startups/p-2):** EUR 54K in three tranches over 2.5 years. Micro or small company established in Slovenia, up to 100% of operating costs. About 40 companies per year after a DEMO Day pre-selection. Amounts were raised in a 2024 update, so confirm with the fund. No startup visa found; non-EU founders need a work permit route.
-- **Uzbekistan, [IT Park Land of Startups](https://www.uzdaily.uz/en/it-park-to-launch-us5m-global-startup-program-in-2027/):** USD 5M prize fund, 25 winners. Global market-entry programme for founders worldwide, launching 2027. Announced, not open yet.
-- **Uruguay, ANII Proyecta Uruguay:** attracts foreign startups to relocate, with USD 70K non-reimbursable (70% of cost) in the 2021 edition and up to USD 400K co-investment. No 2026 call found. [anii.org.uy](https://anii.org.uy)
-- **Peru, Startup Perú PLUG:** seed capital up to USD 38K to install a foreign scale-up in Peru (2022 edition, 1 to 7 years old, sales of at least USD 80K). No current call found. [startup.proinnovate.gob.pe](https://startup.proinnovate.gob.pe)
-- **Sri Lanka, ICTA Spiralation:** up to LKR 1.5M for Sri Lankan-registered tech startups under three years old. Latest cohort page found is 2022. [icta.lk](https://www.icta.lk)
 
 ## Checked, nothing reliable
 

@@ -8,7 +8,7 @@ Thanks for helping keep this list honest. Quality over quantity: one verified ro
 2. The funder's stated maximum, in its original currency.
 3. One line of eligibility, including the catch (citizenship, entity location, age, degree, ownership share, relocation).
 4. Status and the date you checked it.
-5. Tag: `P` (primary confirmed) or `S` (secondary only, goes to Watchlist).
+5. Tag: `P` (primary confirmed) or `S` (secondary only, not accepted as a main row).
 6. Type: `G` grant, `G+` grant plus debt or equity-linked, `Cr` credits, `Cap` capital (loan, debt or equity), `V` visa or residence route.
 
 For country sections, say whether an **Indian founder** can apply from India, must incorporate locally, or must relocate.
@@ -19,7 +19,7 @@ For country sections, say whether an **Indian founder** can apply from India, mu
 - Listicles and SEO blogs as the only source.
 - Equity funds, convertible notes and loans described as grants.
 - Programs with no verifiable call in the last 24 months.
-- Programs whose page states no ceiling (put them in the Watchlist).
+- Programs whose page states no ceiling (leave them out).
 
 ## Ordering
 
