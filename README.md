@@ -2,9 +2,9 @@
 
 > Non-dilutive money for startups, filtered for signal. Built from primary sources (ministry pages, funder pages, official guidelines), not from SEO listicles. Written for **Indian founders**: every row says what an Indian founder can actually do with it.
 
-**Last verified:** 2026-12-10 | **Scope:** India, Global, and 21 countries (A to Z)
+**Last verified:** 2026-12-10 | **Scope:** Global, then 22 countries A to Z (India included)
 
-Every section is ordered from highest to lowest value. Amounts are the funder's stated ceiling, not what a typical winner gets.
+Every table is ordered from highest to lowest value; countries are alphabetical. Amounts are the funder's stated ceiling, not what a typical winner gets.
 
 ## How this list is filtered
 
@@ -28,14 +28,33 @@ Every section is ordered from highest to lowest value. Amounts are the funder's 
 
 ## Contents
 
-- [India: Central government](#india-central-government)
-- [India: State government](#india-state-government)
-- [India: Corporates and foundations](#india-corporates-and-foundations)
-- [India: Bilateral calls (DST / TDB)](#india-bilateral-calls-dst--tdb)
-- [Global: big tech and corporate programs](#global-big-tech-and-corporate-programs)
-- [Global: foundations, prizes and open-source money](#global-foundations-prizes-and-open-source-money)
+- [Global](#global)
+  - [Big tech and corporate programs](#big-tech-and-corporate-programs)
+  - [Foundations, prizes and open-source money](#foundations-prizes-and-open-source-money)
+  - [Supranational: European Union](#supranational-european-union)
 - [Countries A to Z](#countries-a-to-z)
-- [Supranational: European Union](#supranational-european-union)
+  - [Australia](#australia)
+  - [Canada](#canada)
+  - [Chile](#chile)
+  - [China](#china)
+  - [Denmark](#denmark)
+  - [Estonia](#estonia)
+  - [Finland](#finland)
+  - [France](#france)
+  - [Germany](#germany)
+  - [India](#india)
+  - [Ireland](#ireland)
+  - [Israel](#israel)
+  - [Japan](#japan)
+  - [Netherlands](#netherlands)
+  - [New Zealand](#new-zealand)
+  - [Singapore](#singapore)
+  - [South Korea](#south-korea)
+  - [Sweden](#sweden)
+  - [Switzerland](#switzerland)
+  - [United Arab Emirates](#united-arab-emirates)
+  - [United Kingdom](#united-kingdom)
+  - [United States](#united-states)
 - [Hidden gems](#hidden-gems)
 - [Traps: things SEO sites get wrong](#traps-things-seo-sites-get-wrong)
 - [Watchlist (single-source or unconfirmed)](#watchlist-single-source-or-unconfirmed)
@@ -43,74 +62,11 @@ Every section is ordered from highest to lowest value. Amounts are the funder's 
 
 ---
 
-## India: Central government
+## Global
 
-Start here. Most of these are listed in the DPIIT [Startup Schemes Playbook, June 2026](https://www.startupindia.gov.in/content/dam/startupindia/homebanners/Startup-Schemes-Playbook-June-2026.pdf), which is the single best primary index. Figures below are the playbook's summary values; confirm on each scheme's guidelines.
+Open to Indian founders without moving your company or citizenship. These come first because they need no local entity.
 
-| Program | Body | Up to | Type | Notes | Status |
-|---|---|---|---|---|---|
-| [RDI Scheme](https://tdb.gov.in/sites/default/files/2026-06/rdi_scheme.pdf) | ANRF/DST via TDB | Rs 1 lakh crore corpus | `Cap` | Long-term low-cost capital for deep-tech R&D, not a grant. TDB approved 22 companies by 30 Apr 2026. IP must stay in India and control with Indian citizens. `P` | Rolling calls |
-| [Startup India Fund of Funds 2.0](https://www.pmindia.gov.in/en/news_updates/cabinet-approves-startup-india-fund-of-funds-2-0-to-mobilize-venture-capital-for-indias-startup-ecosystem) | DPIIT / [SIDBI](https://sidbivcf.in) | Rs 10,000 crore corpus | `Cap` | Reaches you only through SEBI-registered AIFs. You pitch the fund, not the government. `P` | Operational since Apr 2026 |
-| National Quantum Mission startup grants | DST | Rs 25 crore | `G` | Rolling, via four quantum Thematic Hubs. Playbook figure; verify per hub. `P` | Rolling |
-| [ADITI](https://idex.gov.in) | MoD / DIO | Rs 25 crore per project | `G` | Strategic defence tech. `P` | Call-based |
-| [DRDO Technology Development Fund](https://tdf.drdo.gov.in) | DRDO | Rs 10 crore (up to 90% of cost) | `G` | Defence and dual-use tech, MSME/startup led. `P` | Rolling |
-| S&T-PRISM | Ministry of Mines | Rs 2 crore | `G` | Mining, metallurgy, recycling innovation. `P` | Call-based |
-| [iDEX SPARK](https://idex.gov.in) | MoD / DIO | Rs 1.5 crore | `G` | Grants with a procurement path via iDEX Prime. `P` | Challenge-based |
-| [IN-SPACe Seed Fund](https://www.inspace.gov.in) | Dept. of Space | Rs 1 crore | `G` | Space-tech startups and non-government entities. `P` | Call-based |
-| GENESIS | MeitY | Rs 1 crore (floor Rs 10 lakh) | `G` | Tech startups in Tier II/III cities. Applied through [MeitY Startup Hub](https://msh.meity.gov.in) implementing agencies. `P` | Agency-run calls |
-| [NIDHI Seed Support Programme](https://nidhi.dst.gov.in) | DST | Rs 1 crore | `G+` | Via DST-supported incubators only. `P` | Per-incubator |
-| [BIRAC BIG](https://www.birac.nic.in/webcontent/1761936564_big_new_guidelines_nov_2025.pdf) | DBT / BIRAC | Rs 50 lakh, 18 months | `G` | Biotech ideation to PoC. Guidelines say two national calls a year, typically 1 Jan and 1 Jul. Once per startup. Check [birac.nic.in](https://www.birac.nic.in) for the live call. `P` | Annual (last confirmed call closed 30 Nov 2025) |
-| BIRAC SPARSH | DBT / BIRAC | Rs 50 lakh, 18 months | `G` | Affordable social-health products. `P` | Call-based |
-| PRISM | DSIR | Rs 50 lakh | `G` | Prototype and commercialisation for individuals, startups, MSMEs. `P` | Call-based |
-| Digital Communication Innovation Square (DCIS) | DoT | Rs 50 lakh | `G` | Telecom and digital communication products. `P` | Call-based |
-| GREAT (Technical Textiles) | Ministry of Textiles | Rs 50 lakh, 18 months | `G` | No royalty, no equity. `P` | Call-based |
-| [NIDHI-PRAYAS 2.0](https://nidhi.dst.gov.in/prayas2-0/) | DST | Rs 40 lakh (Level 2); Rs 20 lakh (Level 1) | `G` | Prototype stage, via PRAYAS Centres. Centre intake window was 19 May to 19 Jun 2026. `P` | Per-centre |
-| [Atal New India Challenge 2.0](https://www.aim.gov.in/pdf/ANIC-2.0-Final-Guidelines.pdf) | AIM / NITI Aayog | See guidelines (May 2026) | `G` | The one AIM scheme you apply to directly; AICs are applied to individually. `P` | Call-based |
-| [Startup India Seed Fund (SISFS)](https://seedfund.startupindia.gov.in) | DPIIT | Rs 20 lakh grant + Rs 50 lakh convertible debt | `G+` | Via approved incubators. Needs DPIIT recognition. Window for new startup applications reported closed 31 May 2026 with no new call announced as of Oct 2026. Sources conflict on the exact close date (15 vs 31 May), so check the portal. `P` | Closed |
-| RKVY-RAFTAAR agri incubation | Agriculture Ministry | Rs 25 lakh seed; Rs 5 lakh pre-seed | `G` | Via agri-business incubators. `P` | Per-incubator |
-| MeitY TIDE 2.0 | MeitY | Rs 7 lakh (PoC) | `G` | Incubator-run intake; EIR tracks around Rs 4 lakh. `P` | Per-incubator |
-
-## India: State government
-
-| Program | Up to | Type | Notes | Status |
-|---|---|---|---|---|
-| [Karnataka ELEVATE NxT](https://www.missionstartupkarnataka.org/elevate-karnataka) | Rs 1 crore, milestone based | `G` | Deep-tech, Rs 150 crore corpus. 983 applications from across India in 2026; winners are required to register locally. `P` | Annual (closed Feb 2026) |
-| Karnataka ELEVATE (Aspire, Shakti, Unnati, general) | Rs 50 lakh | `G` | Four tracks ran together in the 25th call (applications opened 25 May 2026); 196 startups selected across the four. Equity-free. `P` | Annual |
-
-More state programs (Karnataka Government First, Andhra Pradesh, Kerala) are single-source and sit in the [Watchlist](#watchlist-single-source-or-unconfirmed).
-
-## India: Corporates and foundations
-
-Honest summary: **there is no large, standing, open-application grant from Tata or Mahindra for startups.** What exists is below, in value order.
-
-| Program | Funder | Up to | Type | Who it is really for | Status |
-|---|---|---|---|---|---|
-| [Tata Transformation Prize](https://www.nyas.org/awards/tata-transformation/) | Tata Sons with NY Academy of Sciences | Rs 2 crore per category (Food Security, Sustainability, Healthcare) | `G` | **Individual researchers with a doctorate working in India, not startups.** No teams. Max Rs 10 lakh prior Tata funding in 2023 to 2026. `P` | Annual. 2026 closed 2 Jun, ceremony 4 Dec. 2027 not announced |
-| [Samsung Solve for Tomorrow](https://www.samsung.com/in/solvefortomorrow/) | Samsung India with IIT Delhi (FITT) | Rs 2 crore total to top 4 teams | `G` | **Ages 14 to 22 only.** Incubation grants at IIT Delhi. 2026 window was 7 May to 3 Jul. `P` | Annual |
-| [Tata Social Enterprise Challenge](https://www.tatasechallenge.org) | Tata Group with IIM Calcutta | Rs 5 lakh (winner, 2025); seed pitch up to Rs 1 crore | `G` + `Cap` | Social enterprises. Prizes were Rs 5/3/2 lakh in 2025; Tata Sons seeded a Rs 25 lakh rotating investment corpus at IIM Calcutta Innovation Park. 14th edition launched 10 Jul 2026. `P` | Annual (closed). Sources disagree on the 2026 close date |
-| [Qualcomm Design in India Challenge](https://www.qualcomm.com/company/locations/india/design-in-india-program/design-in-india-challenge/faqs) | Qualcomm India | Rs 50 lakh (winner prize); up to Rs 3.2 lakh prototype grant per shortlisted company | `G` | **Registered Indian hardware/embedded startups, not students.** One entry per company, must build on Qualcomm platforms. Figures are from the 2022 to 2023 rules. `P` | No 2026 call page found. Check the program page |
-| [Kotak BizLabs](https://www.kotak.bank.in/en/about-us/kotak-bizlabs.html) | Kotak Mahindra Bank | Rs 15 lakh | `G` | Select DPIIT-registered startups. Confirm cohort timing on the page. `P` | Check page |
-| [Wadhwani Liftoff](https://wadhwanifoundation.org) | Wadhwani Foundation via partner incubators | Credits (banners cite $150K startup credits) | `Cr` | Free 12-week programme run through partner TBIs and AICs. Not cash. `P` | Per-partner |
-| Tata Innovation Fellowship | DBT (named for Tata) | Fellowship plus research grant | `G` | **Individual life-science researchers under 55.** Not a startup program. `P` | Annual |
-
-Not grants, but worth knowing: Mahindra Last Mile Mobility won the Earthshot Prize 2026 (GBP 1 million) as a corporate winner, and the old "Mahindra Rise Prize" ($1M) dates from 2014 and is not an open program. The practical Mahindra route (AIC Mahindra e-Hub at Mahindra University) is single-source and sits in the Watchlist.
-
-## India: Bilateral calls (DST / TDB)
-
-Rarely ranked by SEO and often under-applied. These are government-to-government calls that fund an **Indian company paired with a partner company abroad**. The Indian side applies through TDB or GITA, and the partner applies to its own country's agency. Both applications must succeed.
-
-| Program | Partner agency | Up to | Type | The catch | Status |
-|---|---|---|---|---|---|
-| [India-Israel I4F: PoC, R&D and Pilot](https://innovationisrael.org.il/en/calls_for_proposal/india-israel-poc-rd-pilots/) | DST / GITA with Israel Innovation Authority | USD 2.5M (R&D, 24 months); USD 1M (pilot); USD 100K (feasibility) | `G` | Covers up to 50% of the approved budget, up to 70% for startups under 5 years old. R&D and pilot carry 3% to 5% royalties. Needs an Israeli company partner. 2026 theme was Smart Mobility. `P` | Annual. 2026 calls closed 1 Jun (one page says 11 May) |
-| [India-Israel I4F: Strategic call](https://innovationisrael.org.il/en/calls_for_proposal/israel-india-strategic-i4f-2026/) | DST / GITA with Israel Innovation Authority | USD 5M or 66% of cost, whichever is lower | `G` | Consortium of at least 4: a company and a research institution from each side. Up to 3 years. `P` | Annual. 2026 closed 1 Jun |
-| [India-Finland Joint Innovation Call 2026](https://tdb.gov.in/launch-india-finland-joint-innovation-call-2026) | DST via TDB with Business Finland | Rs 2.5 crore per project (or 50% of Indian cost) | `G` | Indian lead must be a for-profit company with at least 51% Indian-citizen ownership. LLPs, OPCs, partnerships excluded. Projects start Jan 2027. `P` | Closed. Sources give 30 Sep and 28 Aug as the deadline |
-| [India-Sweden Collaborative Industrial R&D](https://tdb.gov.in/india-sweden) | DST via TDB with Vinnova | Rs 150 lakh per project (50%); Vinnova adds up to SEK 2.5M | `G` | Theme was green transition in steel and cement. 2025 call closed 16 Dec 2025. `P` | Annual. No 2026 call found |
-
-Watch [dst.gov.in/call-for-proposals](https://dst.gov.in/call-for-proposals) and [tdb.gov.in](https://tdb.gov.in) for new calls. The DST page also lists research-only bilateral calls (Indo-Japan JSPS, Indo-Swiss), which are not for companies.
-
----
-
-## Global: big tech and corporate programs
+### Big tech and corporate programs
 
 Open to Indian startups without moving company or citizenship. Mostly credits, not cash. Ordered by value.
 
@@ -128,7 +84,7 @@ Open to Indian startups without moving company or citizenship. Mostly credits, n
 | [Google for Startups Accelerator: India](https://blog.google/intl/en-in/inviting-ai-first-startups-to-apply-for-google-for-startups-accelerator-india/) | Google | Equity-free support; up to USD 350K Cloud credits | `Cr` | AI-first, Seed to Series A, **India-based**. Applied from 31 Mar 2026; class of 20 announced 8 Jul. `P` | Annual |
 | [Llama Startup Program](https://ai.meta.com/blog/llama-startup-program/) | Meta | USD 6K per month for up to 6 months | `Cr` | Incorporated startups that raised under USD 10M with at least one developer on staff. `P` | Check page |
 
-## Global: foundations, prizes and open-source money
+### Foundations, prizes and open-source money
 
 Ordered by value. The open-source and internet-freedom funds are the least crowded.
 
@@ -146,11 +102,17 @@ Ordered by value. The open-source and internet-freedom funds are the least crowd
 | [Grand Challenges India](https://birac.nic.in/cfp_view.php?id=118&scheme_type=6) | BIRAC with Gates | Per-call | `G` | India-co-funded version. 2026 diagnostics call ran 12 May to 1 Jul. `P` | Annual |
 | [India-UK InnoXchange](https://nidhi.dst.gov.in/?p=5069) | DST with Innovate UK | Programme support | `Cr` | Exchange programme for tech startups between India and the UK. 2026 call reported live. `P`/`S` | Annual |
 
+### Supranational: European Union
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [EIC Accelerator](https://eic.ec.europa.eu/eic-frequently-asked-questions/faqs-eic-accelerator_en) | EUR 2.5M grant (TRL 6 to 8) plus EUR 1M to 10M equity | `G+` | Applicant must be in an EU member or associated country. Third-country applicants must relocate before Step 2. India is not associated. 2026 cut-offs: 7 Jan, 4 Mar, 6 May, 8 Jul, 2 Sep, 4 Nov. `P` | Rolling cut-offs |
+
 ---
 
 ## Countries A to Z
 
-Twenty-one countries. For each: money first, then the route for an Indian founder. Most national schemes need a locally incorporated company, so the **catch** column is the part that matters. Rows tagged `V` are not money.
+Twenty-two countries, India included, in alphabetical order. For each: government and other money first, then the route for an Indian founder. Most national schemes need a locally incorporated company, so the **catch** column is the part that matters. Rows tagged `V` are not money.
 
 ### Australia
 
@@ -221,6 +183,75 @@ Mainland China's WFOE route and sector "negative list" matter before any of this
 |---|---|---|---|---|
 | [EXIST Business Start-up Grant](https://exist.de/en/programm/gruendungsstipendium/) | Up to EUR 3,000 per month for 12 months, plus up to EUR 30K materials (team) and EUR 5K coaching | `G` | **The applicant is a German university or research institute, not you.** Up to three founders, students past half their degree or graduates within five years, at least one with a degree. Non-EU founders need a residence and work permit for the whole grant. Application is in German. `P` | Rolling, via the host institution |
 
+### India
+
+India has the most money on this list. Everything below applies to an Indian-incorporated company. Start with the central schemes.
+
+#### Central government
+
+Start here. Most of these are listed in the DPIIT [Startup Schemes Playbook, June 2026](https://www.startupindia.gov.in/content/dam/startupindia/homebanners/Startup-Schemes-Playbook-June-2026.pdf), which is the single best primary index. Figures below are the playbook's summary values; confirm on each scheme's guidelines.
+
+| Program | Body | Up to | Type | Notes | Status |
+|---|---|---|---|---|---|
+| [RDI Scheme](https://tdb.gov.in/sites/default/files/2026-06/rdi_scheme.pdf) | ANRF/DST via TDB | Rs 1 lakh crore corpus | `Cap` | Long-term low-cost capital for deep-tech R&D, not a grant. TDB approved 22 companies by 30 Apr 2026. IP must stay in India and control with Indian citizens. `P` | Rolling calls |
+| [Startup India Fund of Funds 2.0](https://www.pmindia.gov.in/en/news_updates/cabinet-approves-startup-india-fund-of-funds-2-0-to-mobilize-venture-capital-for-indias-startup-ecosystem) | DPIIT / [SIDBI](https://sidbivcf.in) | Rs 10,000 crore corpus | `Cap` | Reaches you only through SEBI-registered AIFs. You pitch the fund, not the government. `P` | Operational since Apr 2026 |
+| National Quantum Mission startup grants | DST | Rs 25 crore | `G` | Rolling, via four quantum Thematic Hubs. Playbook figure; verify per hub. `P` | Rolling |
+| [ADITI](https://idex.gov.in) | MoD / DIO | Rs 25 crore per project | `G` | Strategic defence tech. `P` | Call-based |
+| [DRDO Technology Development Fund](https://tdf.drdo.gov.in) | DRDO | Rs 10 crore (up to 90% of cost) | `G` | Defence and dual-use tech, MSME/startup led. `P` | Rolling |
+| S&T-PRISM | Ministry of Mines | Rs 2 crore | `G` | Mining, metallurgy, recycling innovation. `P` | Call-based |
+| [iDEX SPARK](https://idex.gov.in) | MoD / DIO | Rs 1.5 crore | `G` | Grants with a procurement path via iDEX Prime. `P` | Challenge-based |
+| [IN-SPACe Seed Fund](https://www.inspace.gov.in) | Dept. of Space | Rs 1 crore | `G` | Space-tech startups and non-government entities. `P` | Call-based |
+| GENESIS | MeitY | Rs 1 crore (floor Rs 10 lakh) | `G` | Tech startups in Tier II/III cities. Applied through [MeitY Startup Hub](https://msh.meity.gov.in) implementing agencies. `P` | Agency-run calls |
+| [NIDHI Seed Support Programme](https://nidhi.dst.gov.in) | DST | Rs 1 crore | `G+` | Via DST-supported incubators only. `P` | Per-incubator |
+| [BIRAC BIG](https://www.birac.nic.in/webcontent/1761936564_big_new_guidelines_nov_2025.pdf) | DBT / BIRAC | Rs 50 lakh, 18 months | `G` | Biotech ideation to PoC. Guidelines say two national calls a year, typically 1 Jan and 1 Jul. Once per startup. Check [birac.nic.in](https://www.birac.nic.in) for the live call. `P` | Annual (last confirmed call closed 30 Nov 2025) |
+| BIRAC SPARSH | DBT / BIRAC | Rs 50 lakh, 18 months | `G` | Affordable social-health products. `P` | Call-based |
+| PRISM | DSIR | Rs 50 lakh | `G` | Prototype and commercialisation for individuals, startups, MSMEs. `P` | Call-based |
+| Digital Communication Innovation Square (DCIS) | DoT | Rs 50 lakh | `G` | Telecom and digital communication products. `P` | Call-based |
+| GREAT (Technical Textiles) | Ministry of Textiles | Rs 50 lakh, 18 months | `G` | No royalty, no equity. `P` | Call-based |
+| [NIDHI-PRAYAS 2.0](https://nidhi.dst.gov.in/prayas2-0/) | DST | Rs 40 lakh (Level 2); Rs 20 lakh (Level 1) | `G` | Prototype stage, via PRAYAS Centres. Centre intake window was 19 May to 19 Jun 2026. `P` | Per-centre |
+| [Atal New India Challenge 2.0](https://www.aim.gov.in/pdf/ANIC-2.0-Final-Guidelines.pdf) | AIM / NITI Aayog | See guidelines (May 2026) | `G` | The one AIM scheme you apply to directly; AICs are applied to individually. `P` | Call-based |
+| [Startup India Seed Fund (SISFS)](https://seedfund.startupindia.gov.in) | DPIIT | Rs 20 lakh grant + Rs 50 lakh convertible debt | `G+` | Via approved incubators. Needs DPIIT recognition. Window for new startup applications reported closed 31 May 2026 with no new call announced as of Oct 2026. Sources conflict on the exact close date (15 vs 31 May), so check the portal. `P` | Closed |
+| RKVY-RAFTAAR agri incubation | Agriculture Ministry | Rs 25 lakh seed; Rs 5 lakh pre-seed | `G` | Via agri-business incubators. `P` | Per-incubator |
+| MeitY TIDE 2.0 | MeitY | Rs 7 lakh (PoC) | `G` | Incubator-run intake; EIR tracks around Rs 4 lakh. `P` | Per-incubator |
+
+#### State government
+
+| Program | Up to | Type | Notes | Status |
+|---|---|---|---|---|
+| [Karnataka ELEVATE NxT](https://www.missionstartupkarnataka.org/elevate-karnataka) | Rs 1 crore, milestone based | `G` | Deep-tech, Rs 150 crore corpus. 983 applications from across India in 2026; winners are required to register locally. `P` | Annual (closed Feb 2026) |
+| Karnataka ELEVATE (Aspire, Shakti, Unnati, general) | Rs 50 lakh | `G` | Four tracks ran together in the 25th call (applications opened 25 May 2026); 196 startups selected across the four. Equity-free. `P` | Annual |
+
+More state programs (Karnataka Government First, Andhra Pradesh, Kerala) are single-source and sit in the [Watchlist](#watchlist-single-source-or-unconfirmed).
+
+#### Corporates and foundations
+
+Honest summary: **there is no large, standing, open-application grant from Tata or Mahindra for startups.** What exists is below, in value order.
+
+| Program | Funder | Up to | Type | Who it is really for | Status |
+|---|---|---|---|---|---|
+| [Tata Transformation Prize](https://www.nyas.org/awards/tata-transformation/) | Tata Sons with NY Academy of Sciences | Rs 2 crore per category (Food Security, Sustainability, Healthcare) | `G` | **Individual researchers with a doctorate working in India, not startups.** No teams. Max Rs 10 lakh prior Tata funding in 2023 to 2026. `P` | Annual. 2026 closed 2 Jun, ceremony 4 Dec. 2027 not announced |
+| [Samsung Solve for Tomorrow](https://www.samsung.com/in/solvefortomorrow/) | Samsung India with IIT Delhi (FITT) | Rs 2 crore total to top 4 teams | `G` | **Ages 14 to 22 only.** Incubation grants at IIT Delhi. 2026 window was 7 May to 3 Jul. `P` | Annual |
+| [Tata Social Enterprise Challenge](https://www.tatasechallenge.org) | Tata Group with IIM Calcutta | Rs 5 lakh (winner, 2025); seed pitch up to Rs 1 crore | `G` + `Cap` | Social enterprises. Prizes were Rs 5/3/2 lakh in 2025; Tata Sons seeded a Rs 25 lakh rotating investment corpus at IIM Calcutta Innovation Park. 14th edition launched 10 Jul 2026. `P` | Annual (closed). Sources disagree on the 2026 close date |
+| [Qualcomm Design in India Challenge](https://www.qualcomm.com/company/locations/india/design-in-india-program/design-in-india-challenge/faqs) | Qualcomm India | Rs 50 lakh (winner prize); up to Rs 3.2 lakh prototype grant per shortlisted company | `G` | **Registered Indian hardware/embedded startups, not students.** One entry per company, must build on Qualcomm platforms. Figures are from the 2022 to 2023 rules. `P` | No 2026 call page found. Check the program page |
+| [Kotak BizLabs](https://www.kotak.bank.in/en/about-us/kotak-bizlabs.html) | Kotak Mahindra Bank | Rs 15 lakh | `G` | Select DPIIT-registered startups. Confirm cohort timing on the page. `P` | Check page |
+| [Wadhwani Liftoff](https://wadhwanifoundation.org) | Wadhwani Foundation via partner incubators | Credits (banners cite $150K startup credits) | `Cr` | Free 12-week programme run through partner TBIs and AICs. Not cash. `P` | Per-partner |
+| Tata Innovation Fellowship | DBT (named for Tata) | Fellowship plus research grant | `G` | **Individual life-science researchers under 55.** Not a startup program. `P` | Annual |
+
+Not grants, but worth knowing: Mahindra Last Mile Mobility won the Earthshot Prize 2026 (GBP 1 million) as a corporate winner, and the old "Mahindra Rise Prize" ($1M) dates from 2014 and is not an open program. The practical Mahindra route (AIC Mahindra e-Hub at Mahindra University) is single-source and sits in the Watchlist.
+
+#### Bilateral calls (DST / TDB)
+
+Rarely ranked by SEO and often under-applied. These are government-to-government calls that fund an **Indian company paired with a partner company abroad**. The Indian side applies through TDB or GITA, and the partner applies to its own country's agency. Both applications must succeed.
+
+| Program | Partner agency | Up to | Type | The catch | Status |
+|---|---|---|---|---|---|
+| [India-Israel I4F: PoC, R&D and Pilot](https://innovationisrael.org.il/en/calls_for_proposal/india-israel-poc-rd-pilots/) | DST / GITA with Israel Innovation Authority | USD 2.5M (R&D, 24 months); USD 1M (pilot); USD 100K (feasibility) | `G` | Covers up to 50% of the approved budget, up to 70% for startups under 5 years old. R&D and pilot carry 3% to 5% royalties. Needs an Israeli company partner. 2026 theme was Smart Mobility. `P` | Annual. 2026 calls closed 1 Jun (one page says 11 May) |
+| [India-Israel I4F: Strategic call](https://innovationisrael.org.il/en/calls_for_proposal/israel-india-strategic-i4f-2026/) | DST / GITA with Israel Innovation Authority | USD 5M or 66% of cost, whichever is lower | `G` | Consortium of at least 4: a company and a research institution from each side. Up to 3 years. `P` | Annual. 2026 closed 1 Jun |
+| [India-Finland Joint Innovation Call 2026](https://tdb.gov.in/launch-india-finland-joint-innovation-call-2026) | DST via TDB with Business Finland | Rs 2.5 crore per project (or 50% of Indian cost) | `G` | Indian lead must be a for-profit company with at least 51% Indian-citizen ownership. LLPs, OPCs, partnerships excluded. Projects start Jan 2027. `P` | Closed. Sources give 30 Sep and 28 Aug as the deadline |
+| [India-Sweden Collaborative Industrial R&D](https://tdb.gov.in/india-sweden) | DST via TDB with Vinnova | Rs 150 lakh per project (50%); Vinnova adds up to SEK 2.5M | `G` | Theme was green transition in steel and cement. 2025 call closed 16 Dec 2025. `P` | Annual. No 2026 call found |
+
+Watch [dst.gov.in/call-for-proposals](https://dst.gov.in/call-for-proposals) and [tdb.gov.in](https://tdb.gov.in) for new calls. The DST page also lists research-only bilateral calls (Indo-Japan JSPS, Indo-Swiss), which are not for companies.
+
 ### Ireland
 
 | Program | Up to | Type | The catch | Status |
@@ -234,7 +265,7 @@ Mainland China's WFOE route and sector "negative list" matter before any of this
 | [IIA Startup Fund](https://innovationisrael.org.il/en/programs/startup-fund/) | NIS 15M (Round A, 30% of the round); NIS 6M (Seed, 50%); NIS 2M (Pre-Seed, 60%) | `G` | Israeli-incorporated company, mostly R&D, matches a private round. Periphery and under-represented founders get +10%. `P` | Rolling |
 | [IIA Tnufa (Ideation)](https://innovationisrael.org.il/en/programs/ideation-tnufa-incentive-program/) | NIS 200K (80% of NIS 250K) | `G` | Conditional grant for Israeli entrepreneurs, open before a company exists. `P` | Rolling |
 
-For India-Israel joint R&D that Indian companies can enter, use [I4F](#india-bilateral-calls-dst--tdb).
+For India-Israel joint R&D that Indian companies can enter, use [I4F](#bilateral-calls-dst--tdb).
 
 ### Japan
 
@@ -300,20 +331,12 @@ For India-Israel joint R&D that Indian companies can enter, use [I4F](#india-bil
 
 ### United States
 
-Federal startup grants go to US-owned companies. For an Indian founder the useful US money is the non-US-restricted funds already listed in the Global sections: the [Open Technology Fund](#global-foundations-prizes-and-open-source-money) and the [Thiel Fellowship](#global-foundations-prizes-and-open-source-money).
+Federal startup grants go to US-owned companies. For an Indian founder the useful US money is the non-US-restricted funds already listed in the Global sections: the [Open Technology Fund](#foundations-prizes-and-open-source-money) and the [Thiel Fellowship](#foundations-prizes-and-open-source-money).
 
 | Program | Up to | Type | The catch | Status |
 |---|---|---|---|---|
 | [ARPA-H SBIR/STTR](https://arpa-h.gov/explore-funding/sbir) | USD 3.5M (Phase 2); USD 600K (Phase 1) | `G` (contracts) | US small business rules apply: PI more than 50% employed by the company, most work done in-house. `P` | Open topics |
 | [NSF SBIR/STTR](https://seedfund.nsf.gov/solicitation-eligibility/) | USD 1.25M (Phase 2) | `G` | Company must be at least 51% owned and controlled by US citizens or permanent residents. Program reauthorized 13 Apr 2026 through 30 Sep 2031 with new foreign-risk rules. `P` | Open |
-
----
-
-## Supranational: European Union
-
-| Program | Up to | Type | The catch | Status |
-|---|---|---|---|---|
-| [EIC Accelerator](https://eic.ec.europa.eu/eic-frequently-asked-questions/faqs-eic-accelerator_en) | EUR 2.5M grant (TRL 6 to 8) plus EUR 1M to 10M equity | `G+` | Applicant must be in an EU member or associated country. Third-country applicants must relocate before Step 2. India is not associated. 2026 cut-offs: 7 Jan, 4 Mar, 6 May, 8 Jul, 2 Sep, 4 Nov. `P` | Rolling cut-offs |
 
 ---
 
