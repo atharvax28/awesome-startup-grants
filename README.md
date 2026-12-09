@@ -2,7 +2,7 @@
 
 > Non-dilutive money for startups, filtered for signal. Built from primary sources (ministry pages, funder pages, official guidelines), not from SEO listicles. Written for **Indian founders**: every row says what an Indian founder can actually do with it.
 
-**Last verified:** 2026-12-10 | **Scope:** Global, then 22 countries A to Z (India included)
+**Last verified:** 2026-12-10 | **Scope:** Global, then 60 countries A to Z (India included)
 
 Every table is ordered from highest to lowest value; countries are alphabetical. Amounts are the funder's stated ceiling, not what a typical winner gets.
 
@@ -33,31 +33,70 @@ Every table is ordered from highest to lowest value; countries are alphabetical.
   - [Foundations, prizes and open-source money](#foundations-prizes-and-open-source-money)
   - [Supranational: European Union](#supranational-european-union)
 - [Countries A to Z](#countries-a-to-z)
+  - [Armenia](#armenia)
   - [Australia](#australia)
+  - [Austria](#austria)
+  - [Bangladesh](#bangladesh)
+  - [Belgium](#belgium)
+  - [Brazil](#brazil)
   - [Canada](#canada)
   - [Chile](#chile)
   - [China](#china)
+  - [Colombia](#colombia)
+  - [Costa Rica](#costa-rica)
+  - [Croatia](#croatia)
+  - [Cyprus](#cyprus)
+  - [Czechia](#czechia)
   - [Denmark](#denmark)
   - [Estonia](#estonia)
   - [Finland](#finland)
   - [France](#france)
+  - [Georgia](#georgia)
   - [Germany](#germany)
+  - [Iceland](#iceland)
   - [India](#india)
   - [Ireland](#ireland)
   - [Israel](#israel)
+  - [Italy](#italy)
   - [Japan](#japan)
+  - [Kazakhstan](#kazakhstan)
+  - [Latvia](#latvia)
+  - [Luxembourg](#luxembourg)
+  - [Malaysia](#malaysia)
+  - [Malta](#malta)
+  - [Mauritius](#mauritius)
+  - [Morocco](#morocco)
   - [Netherlands](#netherlands)
   - [New Zealand](#new-zealand)
+  - [Norway](#norway)
+  - [Peru](#peru)
+  - [Philippines](#philippines)
+  - [Poland](#poland)
+  - [Portugal](#portugal)
+  - [Qatar](#qatar)
+  - [Romania](#romania)
+  - [Rwanda](#rwanda)
+  - [Saudi Arabia](#saudi-arabia)
+  - [Serbia](#serbia)
   - [Singapore](#singapore)
+  - [South Africa](#south-africa)
   - [South Korea](#south-korea)
+  - [Spain](#spain)
   - [Sweden](#sweden)
   - [Switzerland](#switzerland)
+  - [Taiwan](#taiwan)
+  - [Thailand](#thailand)
+  - [Turkey](#turkey)
   - [United Arab Emirates](#united-arab-emirates)
   - [United Kingdom](#united-kingdom)
   - [United States](#united-states)
+  - [Uruguay](#uruguay)
+  - [Uzbekistan](#uzbekistan)
+  - [Vietnam](#vietnam)
 - [Hidden gems](#hidden-gems)
 - [Traps: things SEO sites get wrong](#traps-things-seo-sites-get-wrong)
 - [Watchlist (single-source or unconfirmed)](#watchlist-single-source-or-unconfirmed)
+- [Checked, nothing reliable](#checked-nothing-reliable)
 - [Application hygiene](#application-hygiene)
 
 ---
@@ -112,7 +151,13 @@ Ordered by value. The open-source and internet-freedom funds are the least crowd
 
 ## Countries A to Z
 
-Twenty-two countries, India included, in alphabetical order. For each: government and other money first, then the route for an Indian founder. Most national schemes need a locally incorporated company, so the **catch** column is the part that matters. Rows tagged `V` are not money.
+60 countries, India included, in alphabetical order. For each: government and other money first, then the route for an Indian founder. Most national schemes need a locally incorporated company, so the **catch** column is the part that matters. Rows tagged `V` are not money.
+
+### Armenia
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [From Idea to Business](https://hightech.gov.am/en/from-idea-to-business-grant-program) | AMD 10M (go-to-market); AMD 5M (idea stage) | `G` | Ministry of High-Tech Industry grant for a legal entity. Foreign-founder eligibility not stated. The separate NerUzh programme (USD 15K to 30K) is for **diaspora** founders only. `P` | Call-based |
 
 ### Australia
 
@@ -121,6 +166,38 @@ Founders do not need residency to run an Australian company, but money goes only
 | Program | Up to | Type | The catch | Status |
 |---|---|---|---|---|
 | [Industry Growth Program](https://www.business.gov.au/grants-and-programs/industry-growth-program) | AUD 5M (Commercialisation and Growth); AUD 50K to 250K (Early-Stage) | `G` | Australian-incorporated company, turnover under AUD 20M, priority areas of the National Reconstruction Fund. You must get an Advisory Service report first. No citizenship rule stated. `P` | **Paused** to new grant applications (guidelines updated 16 Nov 2026) |
+
+### Austria
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [aws Seedfinancing Deep Tech](https://www.aws.at/en/aws-seedfinancing/) | EUR 800K | `G+` | **Conditionally repayable** grant paid over 1 to 2 years. Small company (under 50 staff) from 1 year before to 5 years after founding, strong growth potential, rounds of EUR 5M+ realistic. Austrian base needed. `P` | Rolling |
+| [aws Preseed Deep Tech](https://www.aws.at/en/aws-preseed-deep-tech/) | EUR 300K with gender bonus (EUR 267K without) | `G` | Non-repayable, 80% of eligible costs. Shareholders must fund 10% as equity. Covers the pre-foundation phase and up to 6 months after registration. `P` | Rolling |
+| [aws Seedfinancing: Innovative Solutions](https://www.aws.at/en/aws-seedfinancing/) | EUR 400K with gender bonus (EUR 356K without) | `G` | 80% of costs (90% with the bonus). Micro or small company, up to 5 years old, project and most value added in Austria, 10% from shareholders. De minimis funded. `P` | Rolling |
+| [aws Preseed: Innovative Solutions](https://www.aws.at/en/aws-preseed/) | EUR 100K with gender bonus (EUR 89K without) | `G` | Same entity rules as above. aws pages disagree on caps by version (one still says EUR 200K), so confirm with aws. `P` | Rolling |
+
+### Bangladesh
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [iDEA Project startup grant](https://idea.gov.bd/service-single/28/Funding) | BDT 1,000,000 (BDT 10 lakh) | `G` | Non-equity grant for ICT-based startups of Bangladeshi entrepreneurs, resident and registered in Bangladesh, paid in tranches against KPIs. One grant per applicant. The ICT Division's [national startup platform](https://startup.ictd.gov.bd/) lists larger tiers (BDT 10 to 30 lakh seed support), but their relationship to iDEA is unclear. `P` | 2025 round. Check page |
+
+### Belgium
+
+Flanders is the verified region here. Brussels (Innoviris) and Wallonia were not confirmed.
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [VLAIO Scale-Ready](https://www.vlaio.be/en/subsidies/scale-ready) | EUR 350K over up to 3 years | `G` | Company established in the Flemish Region, 1 to 5 years old, projected cost of EUR 500K or more. 15 projects chosen. `P` | Annual. Next call 11 to 29 Jan 2027, decision July 2027 |
+| [VLAIO Support for innovative starters](https://www.vlaio.be/en/subsidies/support-innovative-starters) | EUR 50K plus expert guidance | `G` | Small company under 2 years old, active in Flanders, EUR 5K quasi-equity within 4 months. Once per company, at most two applications. Must plausibly reach 5 FTE in 5 years. `P` | Rolling |
+| [PMV co-financing for innovative starters](https://www.vlaio.be/en/node/8546) | EUR 150K | `Cap` | **Subordinated loan**, 4.5%, up to 5 years, needs 20% co-financing from a bank, fund or crowdfunding platform. `P` | Rolling |
+
+### Brazil
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [Finep Subvencao Economica](https://www.finep.gov.br/en/w/5705-finep-amplia-programa-e-vai-investir-r-60-milhoes-em-startups) | Per-call (13 calls in 2024, R$2.4 billion total) | `G` | Non-reimbursable R&D grants for a **Brazilian legal entity** headquartered in Brazil, with main work done there and a financial counterpart from you. Adapting a parent company's foreign solution is excluded. A foreign founder needs a Brazilian company first. `P` | Call-based |
+| [Finep Startup](https://www.finep.gov.br/en/w/5705-finep-amplia-programa-e-vai-investir-r-60-milhoes-em-startups) | R$1M, plus up to R$1M follow-on | `Cap` | **Equity-option investment, not a grant.** Brazilian company with annual revenue up to R$4.8M. Budget was R$60M in the 2018 edital, so confirm the current round. `P` | Call-based |
 
 ### Canada
 
@@ -150,6 +227,42 @@ Grants for foreign-run companies are city-specific and rarely open to a company 
 
 Mainland China's WFOE route and sector "negative list" matter before any of this. Single-source Shanghai and Shenzhen subsidy leads are in the Watchlist.
 
+### Colombia
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [iNNpulsa ALDEA](https://www.innpulsacolombia.com/oportunidades-para-emprender/) | COP 50M in vouchers (iNNpulsa pays 100%) | `Cr` | Redeemable for consulting, mentoring, labs and productive capital. Startups with sales and under seven years of commercial operation. Figure is from the 2024 call. `P` | Annual. Check page |
+| [iNNpulsa digital ventures call 2026](https://www.innpulsacolombia.com/wp-content/uploads/2026/04/PPT-CONVOCATORIAS-ED-2026-1.pdf) | Not stated in the deck | `Cr` | **At least half the team must be Colombian**, team of two or more adults, own digital product with sales between COP 5M and 99.9M. A real barrier for foreign founders. `P` | Annual |
+
+### Costa Rica
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [PROCOMER Programa Impulso Tecnológico](https://procomer.com/programa-impulso-tecnologico/) | CRC 7,000,000 | `G` | 20 companies per round. ICT-services micro, small or medium company with a Costa Rican legal ID and a current MEIC PYME category, exporting or with export potential. A foreign founder with no local company cannot apply. `P` | Call-based. Check page |
+
+### Croatia
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [HAMAG-BICRO Accelerator](https://hamagbicro.hr/bespovratne-potpore/akcelerator/) | EUR 25K grant plus accelerator services worth up to EUR 27K | `G` | Companies up to 5 years old and individuals, TRC 5 to 8 innovation. Croatia-registered company needed. Last round awarded nearly EUR 3M. `P` | Annual |
+| [HAMAG-BICRO Innovation vouchers](https://hamagbicro.hr/hamag-bicro-pruza-podrsku-poduzetnicima-kroz-sve-faze-inovacijskog-ciklusa-od-ideje-do-trzista/) | EUR 10K (85% of cost) | `G` | Croatia-registered micro, small or medium enterprise. `P` | Call-based |
+
+### Cyprus
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [RIF SEED programme](https://www.research.org.cy/en/call-for-proposals-for-the-seed-programme/) | EUR 500K per project (60% funding) | `G` | Startup enterprise registered in the Republic-controlled territories. SEED/0525 closed 12 Sep 2025. `P` | Annual (closed) |
+| [RIF PRE-SEED programme](https://www.fundingprogrammesportal.gov.cy/en/call/call-for-proposals-for-the-creation-and-initial-development-of-startups-with-international-orientation-pre-seed-programme/) | EUR 119,999 per project (100% financing) | `G` | Cyprus-registered or being registered. Covers early hiring, prototype, IP, investor search. The 2023 call closed 3 Nov 2023. `P` | Annual (closed) |
+| [Cyprus Startup Visa](https://www.gov.cy/media/2024/06/Practical-Guide-Startup-Visa.pdf) | n/a | `V` | Non-EU founders, solo or teams of up to five, at least 25% owned by applicants, about EUR 20K access to funds. Up to 150 visas, **scheme valid to December 2026**, so check for renewal. `P` | Check renewal |
+
+### Czechia
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [CzechInvest Technology Incubation](https://czechinvest.gov.cz/en/Homepage/News/June-2022/CzechInvest-seeks-innovative-startups-for-Technology-Incubation) | CZK 5M per startup, to buy services | `Cr` | Czech-registered startup; about 250 startups supported over five years from 2022. Services, not cash. Terms may have changed since the 2022 announcement. `P` | Check page |
+| [ESA BIC Czech Republic](https://czechinvest.gov.cz/en/For-Startups/ESA-BIC-Czech-Republic) | EUR 50K non-equity, up to two years of incubation | `G` | Space-linked technology startups. `P` | Rolling |
+| [Key and Scientific Personnel fast track](https://czechinvest.gov.cz/en/Homepage/News/June-2026/The-Path-for-Talent-to-the-Czech-Republic-Has-Become-Easier) | n/a | `V` | Accelerated visa for key staff of startups with an incubation agreement or a listed technology investor. Extended in June 2026 to research spin-offs. No dedicated Czech startup visa was found. `P` | Open |
+
 ### Denmark
 
 | Program | Up to | Type | The catch | Status |
@@ -177,11 +290,24 @@ Mainland China's WFOE route and sector "negative list" matter before any of this
 | [Bourse French Tech](https://www.bpifrance.fr/nos-actualites/la-bourse-french-tech-comment-ca-marche) | EUR 30K (up to 70% of expenses) | `G` | French-registered company under a year old, fewer than 50 staff. The Bpifrance page is about six years old, so confirm the figures. `P` | Check with Bpifrance |
 | [French Tech Visa for Founders](https://welcome.businessfrance.fr/en/setting-up-a-business/recruiting-international-talent/visas-and-residence-permits/status-of-foreign-company-directors/french-tech-visa-for-founders/) | n/a | `V` | Non-EU founders. First get selected by a French Tech partner incubator or accelerator, then an innovation recognition from DRIEETS. Needs income equal to the minimum wage (EUR 22,768 from 1 Dec 2026). Permit up to four years. `P` | Open |
 
+### Georgia
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [GITA Startup Matching Grants](https://gita.gov.ge/en/news/winners-of-startup-matching-grants-program-revealed-72E55ysBi) | GEL 150K (earlier rounds GEL 100K at 90%) | `G` | Early-stage technology company incorporated in Georgia within two years, parent turnover under GEL 500K, at least 10% from other sources, no repeat winners. Foreign ownership is not ruled out in the pages found, but figures come from older calls, so check [grants.gov.ge](https://grants.gov.ge/en/Grants). `P` | Call-based |
+
 ### Germany
 
 | Program | Up to | Type | The catch | Status |
 |---|---|---|---|---|
 | [EXIST Business Start-up Grant](https://exist.de/en/programm/gruendungsstipendium/) | Up to EUR 3,000 per month for 12 months, plus up to EUR 30K materials (team) and EUR 5K coaching | `G` | **The applicant is a German university or research institute, not you.** Up to three founders, students past half their degree or graduates within five years, at least one with a degree. Non-EU founders need a residence and work permit for the whole grant. Application is in German. `P` | Rolling, via the host institution |
+
+### Iceland
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [Technology Development Fund: Market grants](https://island.is/en/grants-plaza/grant/1-4) | ISK 12M (50% match) | `G` | SMEs spending at least 10% of turnover on R&D. Icelandic legal entity. `P` | Twice a year |
+| [Technology Development Fund: Seed grants (Fræ)](https://island.is/en/grants-plaza/grant/1-42) | ISK 2M | `G` | Companies under five years old and individuals. No matching required. 24% success rate in the second half of 2025. Foreign-owned eligibility not stated, so confirm with Rannís. `P` | Always open |
 
 ### India
 
@@ -267,12 +393,74 @@ Watch [dst.gov.in/call-for-proposals](https://dst.gov.in/call-for-proposals) and
 
 For India-Israel joint R&D that Indian companies can enter, use [I4F](#bilateral-calls-dst--tdb).
 
+### Italy
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [Smart&Start Italia](https://www.invitalia.it/en/incentives-and-tools/smartstart-italia) | Loan covering 80% of a EUR 100K to 1.5M plan (90% for women or under-36 teams) | `Cap` | **Interest-free loan, not a grant**; 30% is forgiven in the southern regions. Innovative startup under 60 months old. **Foreign teams can apply from abroad** with a startup visa, or while still planning to incorporate. Rolling, answer within 60 days. `P` | Rolling |
+| [Italia Startup Visa](https://www.mimit.gov.it/it/incentivi/sostegno-alle-startup-innovative-smart-start-italia) | n/a | `V` | Simplified self-employment visa for non-EU founders of innovative startups; holding it lets you apply for Smart&Start. The only source found for visa terms is old, so confirm current requirements. `P` | Open |
+
 ### Japan
 
 | Program | Up to | Type | The catch | Status |
 |---|---|---|---|---|
 | [JETRO: Projects to Stimulate Direct Investment in Japan](https://www.jetro.go.jp/ext_images/invest/newsroom/2025/8afd0b792bf97c2d/gaiyoshiryo_en.pdf) | JPY 20M (under half of eligible costs for SMEs) | `G` | Foreign-affiliated company **incorporated in Japan** (foreign investors over 1/3 of shares), tech-innovative startup, demonstrating with a Japanese company or research institute. `P` | Annual |
 | [Startup Visa](https://www.jetro.go.jp/en/invest/insights/japan-insight/startup-visas-foreign-entrepreneurs-innovation-economico-renewal.html) | n/a | `V` | Up to two years of "Designated Activities" status via a certified municipality, before you meet the JPY 30M Business Manager threshold. Nationwide since 1 Jan 2025. Municipalities set sector rules. `P` | Open |
+
+### Kazakhstan
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [Astana Hub Seed Money](https://astanahub.com/en/article/kak-poluchit-finansirovanie-dlia-startapa-ili-it-kompanii-v-kazakhstane) | USD 20K (earlier rounds up to about USD 47K) | `G` | IT startups from Kazakhstan, the CIS and the rest of the world can apply, through competitive selection and joining Astana Hub. Figures are from 2021 to 2022 articles. Tech Orda is for Kazakh citizens only. `P` | Rolling. Check page |
+| [Astana Hub resident benefits](https://astanahub.com/en/registration/) | n/a | `V` | Participants can hire unlimited foreign specialists and get work visas up to five years with no work-permit fee. Needs a Kazakhstan-registered company earning 90% of income from priority activities. A digital nomad residency is also listed. `P` | Open |
+
+### Latvia
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [LIAA Science-intensive startups](https://www.liaa.gov.lv/en/article/liaa-launch-support-program-science-intensive-start-ups) | EUR 150K at 50% support | `G` | Latvian company; EUR 1.5M total pool. Older announcement, so confirm it is still running. `P` | Check page |
+| [LIAA Business Incubation Program](https://www.liaa.gov.lv/en/article/applications-liaa-business-incubation-program-remain-open-another-week) | EUR 55K in year one for innovative businesses (EUR 25K for others), 70% intensity, three years | `G` | Via an incubator, Latvian company. `P` | Call-based |
+| [LIAA Innovation Voucher](https://www.liaa.gov.lv/en/article/support-available-entrepreneurs-development-new-products-or-technologies) | EUR 25K | `G` | Pay for new product or technology development with research partners. `P` | Call-based |
+| [Startup Visa](https://www.liaa.gov.lv/en/media/2531/download?attachment=) | n/a | `V` | Up to 5 founders, up to 3 years. After approval you show EUR 30K from a VC or EUR 15K from an accelerator or angel. Figures are from a guide about six years old. `P` | Open |
+
+### Luxembourg
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [Fit 4 Start (Luxinnovation)](https://luxinnovation.lu/start-and-scale-your-business/develop-your-startup/fit4start/current-edition/faqs) | EUR 150K in three tranches (EUR 50K, 80K, 20K), equity-free | `G` | Startup under 5 years old, team of at least 2, no company needed to apply. **Must incorporate in Luxembourg within 9 months**, with EUR 15K paid-up cash. Second tranche needs EUR 50K private equity raised and 2 full-time hires. De minimis cap EUR 200K over three years. Recent news describes EUR 50K for all participants and EUR 100K more for graduates, so check the current edition. `P` | Edition-based. Check the page |
+
+### Malaysia
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [Cradle CIP Sprint](https://mastic.mosti.gov.my/services/sti/sti_grants1_view.php?editid1=35) | RM600K over up to 18 months | `G` | Sdn Bhd under 7 years old with accumulated revenue of RM5M or less. Malaysian ownership rules apply (see CIP Spark). `P` | Rolling |
+| [Cradle CIP Spark](https://www.cradle.com.my/cip-spark/) | RM150K over up to 18 months | `G` | Conditional grant, repayable if terminated. Company under 5 years old, at least 51% Malaysian-owned (or mostly Malaysian staff). Individuals: team of 2+, at least one Malaysian, one living in Malaysia. Pages are 1 to 3 years old. Apply via MYStartup. `P` | Rolling |
+
+### Malta
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [Malta Enterprise Business Start](https://maltaenterprise.com/bstart) | EUR 10K (older rounds paid up to EUR 25K) | `G` | Small startup under 50 staff and EUR 10M turnover, innovative activity. Paid in stages. Round closed 30 Oct 2026. `P` | Annual (closed) |
+| [Malta Startup Residence Programme](https://startup.residencymalta.gov.mt/wp-content/uploads/2025/08/Malta-Startup-Residence-Programme-Eligbility-and-Requirements-V4.2-August-2025.pdf) | n/a | `V` | Non-EU founders and core staff. Startup registered no more than 7 years, EUR 25K tangible investment or paid-up capital, Malta Enterprise approves the business plan. Three-year permit, then five more. Fees EUR 750 per adult. Some nationalities are excluded, so read the document. `P` | Open |
+
+### Mauritius
+
+The residence route for foreign founders is the strongest part.
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [MRIC Research and Innovation Bridges](https://www.mric.mu/apply) | MUR 10M matching grant | `G` | Joint projects with partners in other countries. `P` | Call-based |
+| [MRIC Collaborative Research and Innovation Grant Scheme](https://www.mric.mu/apply) | MUR 5M matching grant, up to 24 months | `G` | Mauritian entities. `P` | Call-based |
+| [MRIC Proof of Concept Scheme](https://www.mric.mu/apply) | MUR 2M for up to 24 months (an older EDB page says MUR 1M) | `G` | Mauritius-based. Confirm which figure applies. `P` | Call-based |
+| [Innovator Occupation Permit](https://www.edbmauritius.org/work-and-Live-in-Mauritius) | n/a | `V` | Combined work and residence permit for foreign founders. No minimum investment: either submit an innovative project to the EDB or register with an MRIC-accredited incubator. Annual progress report and an MVP by year five. `P` | Open |
+
+### Morocco
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [Innovation Support Fund: pilot-phase industrialisation](https://mcinet.gov.ma/en/content/call-projects-innovation-and-industrial-rd-support-2025) | MAD 5M (30% of cost) | `G` | Moroccan company. 2025 call. Industrial rather than startup-specific. `P` | Annual |
+| [Innovation Support Fund: industrial R&D](https://mcinet.gov.ma/en/content/call-projects-innovation-and-industrial-rd-support-2025) | MAD 4M (60% of cost) | `G` | Moroccan company, industrial R&D. `P` | Annual |
+| [Innovation Support Fund: patent valorisation](https://mcinet.gov.ma/en/content/call-projects-innovation-and-industrial-rd-support-2025) | MAD 1M (80% of cost) | `G` | Moroccan company. `P` | Annual |
 
 ### Netherlands
 
@@ -287,6 +475,76 @@ For India-Israel joint R&D that Indian companies can enter, use [I4F](#bilateral
 |---|---|---|---|---|
 | [New to R&D Grant](https://www.callaghaninnovation.govt.nz/products/fund/new-to-r-and-d-grant/) | NZD 400K (40% of eligible R&D) | `G` | Company operating and **incorporated in New Zealand**, under NZD 5K government R&D funding in three years, can fund the other 60%. Callaghan Innovation is being wound down; grants are moving to MBIE Innovation Services, so confirm on [business.govt.nz](https://www.business.govt.nz/news/get-support-with-innovation). `P` | Check MBIE |
 
+### Norway
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [Innovation Norway Startup grant 2](https://www.innovasjonnorge.no/en/tjeneste/oppstartstilskudd-2) | NOK 1M (up to 50% of costs) | `G` | Needs a first solution, customer tests, risk-sharing partners and an IP strategy. A pilot of up to NOK 2M with two-thirds private funding is also described. `P` | Rolling |
+| [Innovation Norway Startup grant 1](https://www.innovasjonnorge.no/en/tjeneste/oppstartstilskudd-1) | NOK 150K (100% of invoiced costs) | `G` | Limited company (AS) under 5 years old, external suppliers only, nine-month project. **Foreign founders must set up an AS or a Norwegian-registered foreign enterprise (NUF) before first payment.** A news item says NOK 200K, so check the current cap. `P` | Rolling |
+
+### Peru
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [Startup Perú: Emprendimientos Dinámicos](https://startup.proinnovate.gob.pe/concursos/emprendimientosdinamicos/) | PEN 150,000 (max 70% of project) | `G` | Company legally constituted in Peru, 1 to 5 years old, sales PEN 120K to 1.2M, team of 2 to 4, up to 8 months. Needs 10% cash match from the team. `P` | Call-based (13G in 2026) |
+| [Startup Perú: Emprendimientos Innovadores](https://startup.proinnovate.gob.pe/concursos/emprendimientos-innovadores/) | PEN 67,000 (PEN 60,000 seed plus PEN 7,000 for an incubator) | `G` | Early-stage team with a minimum viable product and traction, annual sales up to PEN 120K, up to 8 months, must work with an approved incubator or accelerator. `P` | Call-based (13G in 2026) |
+
+### Philippines
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [DOST-PCIEERD Startup Grant Fund](https://pcieerd.dost.gov.ph/work-with-us/2026-call-for-proposal-for-the-pcieerd-startup-grant-fund-program/) | PHP 5M for up to 18 months | `G` | Startup registered with DTI or SEC for 1 to 7 years, with an early prototype or proof of concept. 2026 call ran 3 to 31 Jul. Foreign eligibility not stated. `P` | Annual (closed) |
+| [DTI Startup Venture Fund (QBO / NDC)](https://innovate.dti.gov.ph/dti-launches-p250m-philippine-startup-venture-fund/) | PHP 250M pool | `Cap` | **Venture investment, not a grant**, for Philippine startups at seed to Series B. `P` | Rolling |
+
+### Poland
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [Poland Prize (Startup Booster Poland)](https://en.parp.gov.pl/component/site/site/en-poland-prize) | PLN 400K (100% of eligible costs) | `G` | **Built for foreign startups.** Apply to one of five accelerators, win selection, then incorporate in Poland as a micro or small company (under five years old). Includes a three-month soft-landing concierge. PARP pages give 28 Feb and 19 Apr 2026 as the deadline. `P` | Annual (closed) |
+
+### Portugal
+
+Portugal's strength is residence routes. The grants I could confirm do not state amounts, so they are in the Watchlist.
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [Startup Visa](https://www.iapmei.pt/Paginas/StartUP-Visa-en.aspx) | n/a | `V` | Non-Schengen founder, over 18, EUR 5,146.80 in a bank account, contract with a certified incubator, potential for EUR 325K annual turnover or assets within five years. `P` | Open |
+| [Tech Visa](https://startupportugal.com/programs/tech-visa/) | n/a | `V` | Certified Portuguese company recruits highly qualified non-Schengen staff; at most half of its workforce this way. `P` | Open |
+
+### Qatar
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [Startup Qatar Investment Program: GROW](https://www.qdb.qa/Financing-And-Funding/Equity-And-Investment/Startup-Qatar-Investment-Program) | USD 5.5M | `Cap` | **Investment, milestone-tranched.** Established global startups (3+ years) expanding into Qatar. `P` | Rolling |
+| [Startup Qatar Investment Program: START](https://www.qdb.qa/Financing-And-Funding/Equity-And-Investment/Startup-Qatar-Investment-Program) | USD 1.1M (the 2024 launch said USD 500K) | `Cap` | **Investment.** Startups launching in Qatar with a validated concept. International founders are explicitly targeted. Priority sectors: AI/ML, agritech, SaaS, climate, cybersecurity, edtech, fintech, healthtech, IoT. `P` | Rolling |
+
+### Romania
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [Start-Up Nation Romania (4th edition)](https://oportunitati-ue.gov.ro/en/program/programul-start-up-nation/) | RON 250K (about EUR 50K), up to 90% of costs | `G` | Natural persons aged 18 to 35 (or from less developed regions) setting up a new SME, mandatory entrepreneurship training, at least two jobs created, three years of operation. EUR 446M budget. Foreign-national eligibility not stated. `P` | Annual |
+
+### Rwanda
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [Rwanda Innovation Fund (Angaza Capital)](https://rdb.rw/wp-content/uploads/2023/02/INVESTMENT-CRITERIA-FOR-THE-RWANDA-INNOVATION-FUND-.pdf) | USD 2M (typical USD 250K to 2M) | `Cap` | **Venture equity, not a grant.** Seed to Series B tech startups with USD 50K to 5M annual revenue, headquartered or operating in Rwanda or East Africa. Foreign-founded companies may qualify. Criteria document is from 2023. `P` | Rolling |
+
+### Saudi Arabia
+
+I found no grant open to a foreign-run startup without a Saudi partner. What exists is residence and licensing.
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [Premium Residency: Entrepreneur track](https://www.monshaat.gov.sa/en/node/271879) | n/a | `V` | Startup exempt from Nitaqat for three years, two staff can be nominated for Special Talent residency, family included. Thresholds and fees were not in the source. `P` | Open |
+
+### Serbia
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [Innovation Fund Matching Grants](https://www.inovacionifond.rs/en/programs/matching-grants) | EUR 500K (70% for micro and small, 60% for medium) | `G` | Serbian-registered, 51%+ privately owned micro, small or medium company, 18-month project, application in English. No citizenship rule found. Older manuals cap at EUR 300K. `P` | Call-based |
+| [Innovation Fund Mini Grants](https://www.inovacionifond.rs/en/programs/mini-grants/public-call-for-the-mini-grants-program) | EUR 120K (70% of cost; earlier calls EUR 80K) | `G` | Company incorporated in Serbia within ten years, **majority-owned by Serbian residents**, so a foreign-owned company may not qualify. Co-funding must be private. `P` | Call-based |
+
 ### Singapore
 
 | Program | Up to | Type | The catch | Status |
@@ -295,6 +553,13 @@ For India-Israel joint R&D that Indian companies can enter, use [I4F](#bilateral
 | [Global Innovation Alliance co-innovation calls](https://www.enterprisesg.gov.sg/grow-your-business/innovate-with-us/market-access-and-networks/global-innovation-alliance/cip-programmes) | Project co-funding | `G` | Requires a Singapore company plus an overseas partner. The India-Singapore collaborative R&D call is listed as Closed. `P` | Per-call |
 | [EntrePass](https://www.mom.gov.sg/passes-and-permits/entrepass/eligibility) | n/a | `V` | Any nationality. ACRA-registered company, you own 30%+, and one of: SGD 100K raised in one round, backing from a recognised incubator or accelerator (including Startup SG partners), registered IP, or a prior exit. `P` | Open |
 
+### South Africa
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [TIA Technology Development Fund](https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/technology-development-fund/) | ZAR 50M over 1 to 10 years (floor ZAR 500K) | `G+` | Science councils, universities, SMMEs and startups. Needs a proof of concept and main development in South Africa. **Foreign-owned IP must be licensed or assigned to a local institution** and meet South African equity and B-BBEE rules. `P` | Rolling |
+| [TIA Grassroots Innovation Programme](https://www.tia.org.za/storage/2026/06/Grassroots-Innovation-Programme.pdf) | ZAR 260K | `G` | Pure grant, no return required. TIA's checklist asks for South African citizens or permanent residents (the newer FAQ says citizens), or an existing South African company. Foreign nationals cannot apply as individuals. `P` | Call-based |
+
 ### South Korea
 
 | Program | Up to | Type | The catch | Status |
@@ -302,6 +567,13 @@ For India-Israel joint R&D that Indian companies can enter, use [I4F](#bilateral
 | [K-Startup Grand Challenge](https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1068000) | KRW 100M (top prizes) plus visa, incorporation and market-entry support | `G` | **Built for overseas founders.** 2025: 2,626 teams applied for 80 spots. 2026 window ran 6 May to 17 Jun, so expect the next around April to May 2027. `P` | Annual (closed) |
 | [Global Startup Commercialization Program](https://www.mss.go.kr/site/eng/ex/bbs/View.do?cbIdx=244&bcIdx=1052257&parentSeq=1052257) | KRW 80M ceiling (KRW 50M average) | `G` | Foreign startups via the Global Startup Center. 2026 window ran 18 Mar to 10 Apr. `P` | Annual (closed) |
 | Startup Korea Special Visa | n/a | `V` | For innovative foreign startups regardless of degree or IP count. Details at the MSS notices above. `P` | Open |
+
+### Spain
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [ENISA participating loans](https://www.enisa.es/servicios/financiacion/startups-y-pymes/) | EUR 1.5M | `Cap` | **Loans, not grants**: EUR 25K to 1.5M, up to 7 years, interest tied to results, no guarantees. Spanish-incorporated SME with tax domicile in Spain, equity at least equal to the loan. `P` | Rolling |
+| [CDTI NEOTEC](https://www.ciencia.gob.es/Convocatorias/2025/NEOTEC2025.html) | EUR 325K (EUR 250K standard) | `G` | Up to 70% of budget (85% with PhD hires). Small tech company at most three years old with EUR 20K paid-up capital. 2025 call resolved EUR 40M to 130 SMEs. No 2026 call found. `P` | Annual |
 
 ### Sweden
 
@@ -314,6 +586,28 @@ For India-Israel joint R&D that Indian companies can enter, use [I4F](#bilateral
 | Program | Up to | Type | The catch | Status |
 |---|---|---|---|---|
 | [Innosuisse Start-up Innovation Projects](https://www.innosuisse.admin.ch/en/start-up-innovation-projects) | No fixed cap; up to 70% of project costs, 36 months | `G` | Swiss-headquartered company in the commercial register (not one still being incorporated), under 5 years old, scalable business model. You fund at least 30% in cash. `P` | Rolling |
+
+### Taiwan
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [SBIR Taiwan, Phase 2](https://sbir.org.tw/en) | NT$6M per year (NT$12M over two years) | `G` | Taiwan SME with paid-in capital of NT$100M or less or under 200 employees. Phase 1 is NT$1.5M for six months. `P` | Rolling |
+| [Employment Gold Card / Entrepreneur Visa](https://ws.ndc.gov.tw/Download.ashx?u=LzAwMS9hZG1pbmlzdHJhdG9yLzI5L3JlbGZpbGUvMC8xMTQxMi8yMjA3YWE5Zi0wNWFmLTQyOTAtYmEzYy1mMDg1ZDYzZmY3NTkucGRm&n=RmVlLUNoYXJnaW5nIFN0YW5kYXJkcyBmb3IgRW1wbG95bWVudCBHb2xkIENhcmRzLCBFbXBsb3ltZW50IFBhc3MgQ2FyZHMgYW5kIEVudHJlcHJlbmV1ciBWaXNhcy5wZGY%3D&icon=..pdf) | n/a | `V` | Foreign founders need one of these to run a Taiwan company or take MOEA startup loans (up to NT$12M for capex). Fee is a few thousand NT$. Eligibility thresholds were not in the source found. `P` | Open |
+
+### Thailand
+
+I did not find a grant open to foreign founders. The Smart Visa is the route.
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [Smart Visa: SMART-S (startups)](https://smart-visa.boi.go.th/smart/) | n/a | `V` | Up to two years for founders of startups in target industries (digital, biotech, automation, clean energy) **certified by NIA or DEPA**. Hold 25% or be a director, THB 600K deposit for three months, health insurance. No work permit needed. Six-month and one-year tracks exist for incubator or accelerator participants. `P` | Open |
+
+### Turkey
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [TUBITAK 1812 BiGG Seed (BiGG+)](https://tubitak.gov.tr/en/announcement/bigg-seed-investment-20261-call-open-applications) | TRY 8M | `Cap` | **Equity investment, not a grant.** Turkey-domiciled company founded after 1 Jan 2016 that completed a 1812 pre-seed or 1512 project. `P` | Call-based (2026/1) |
+| [TUBITAK 1812 BiGG Pre-seed](https://tubitak.gov.tr/en/announcement/1812-investment-based-entrepreneurship-support-program-2026-1-pre-seed-investment-call-open-applications) | TRY 1.35M for a 3% stake (same again as follow-on) | `Cap` | **Equity.** Applicants must be enrolled in or graduated from a Turkish university programme and hold no shares in another company; investee company must be Turkish. `P` | Call-based (2026/1) |
 
 ### United Arab Emirates
 
@@ -337,6 +631,25 @@ Federal startup grants go to US-owned companies. For an Indian founder the usefu
 |---|---|---|---|---|
 | [ARPA-H SBIR/STTR](https://arpa-h.gov/explore-funding/sbir) | USD 3.5M (Phase 2); USD 600K (Phase 1) | `G` (contracts) | US small business rules apply: PI more than 50% employed by the company, most work done in-house. `P` | Open topics |
 | [NSF SBIR/STTR](https://seedfund.nsf.gov/solicitation-eligibility/) | USD 1.25M (Phase 2) | `G` | Company must be at least 51% owned and controlled by US citizens or permanent residents. Program reauthorized 13 Apr 2026 through 30 Sep 2031 with new foreign-risk rules. `P` | Open |
+
+### Uruguay
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [Semilla ANDE 2025](https://ande.org.uy/images/2025/emprendimientos/Semilla/25.07_Bases_Semilla_ANDE_2025.pdf) | UYU 900,000 (team funds at least 20%) | `G` | Instrument for local entrepreneurs, not the foreign-startup channel. Projects already publicly funded for the same objective (ANII, PIADE and others) are excluded. `P` | 2025 call. Check [ande.org.uy](https://ande.org.uy) |
+
+### Uzbekistan
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [IT Park Digital Startups Program](https://www.outsource.gov.uz/en/media/presentation-of-the-digital-startups-program-support-for-startups) | USD 100K state match (1+1 with foreign VC or angels); R&D vouchers up to USD 50K | `G+` | USD 50M programme. Matches private money from international funds or angels dollar for dollar, so you need that investor first. Participants get IT Park resident status from 1 Apr 2026. `P` | Rolling |
+| [IT Visa](https://www.outsource.gov.uz/en/media/the-role-of-it-park-in-supporting-foreign-entrepreneurs-in-uzbekistan) | n/a | `V` | Multiple-entry visa up to three years (five planned) for founders and staff of IT Park residents. Residents pay 0% corporate tax. `P` | Open |
+
+### Vietnam
+
+| Program | Up to | Type | The catch | Status |
+|---|---|---|---|---|
+| [NATIF innovative startup support](https://www.natif.gov.vn/tin-tuc/tin-hoat-dong/dinh-huong-tai-tro-ho-tro-doi-moi-sang-tao-nam-2027) | VND 3 billion over up to 24 months (up to 50% of cost in the 2026 AI call) | `G` | Eligibility is framed as Vietnamese enterprises and organisations, so a Vietnam-registered company. Whether foreign ownership qualifies is not stated. `P` | Annual. 2027 funding directions published |
 
 ---
 
@@ -402,6 +715,35 @@ Reported by an aggregator or one outlet only, or the funder's page does not stat
 - DST-iTBI Ignition Grant, up to Rs 10 lakh, reported close 30 Apr 2026.
 - Villgro MAP-Health and Schaeffler Social Innovator Fellowship (rolling).
 - Build with Gemini XPRIZE, closed 17 Aug 2026.
+- **Slovenia, [Slovene Enterprise Fund P2 startup incentive](https://www.startup.si/en-us/for-startups/p-2):** EUR 54K in three tranches over 2.5 years. Micro or small company established in Slovenia, up to 100% of operating costs. About 40 companies per year after a DEMO Day pre-selection. Amounts were raised in a 2024 update, so confirm with the fund. No startup visa found; non-EU founders need a work permit route.
+- **Uzbekistan, [IT Park Land of Startups](https://www.uzdaily.uz/en/it-park-to-launch-us5m-global-startup-program-in-2027/):** USD 5M prize fund, 25 winners. Global market-entry programme for founders worldwide, launching 2027. Announced, not open yet.
+- **Uruguay, ANII Proyecta Uruguay:** attracts foreign startups to relocate, with USD 70K non-reimbursable (70% of cost) in the 2021 edition and up to USD 400K co-investment. No 2026 call found. [anii.org.uy](https://anii.org.uy)
+- **Peru, Startup Perú PLUG:** seed capital up to USD 38K to install a foreign scale-up in Peru (2022 edition, 1 to 7 years old, sales of at least USD 80K). No current call found. [startup.proinnovate.gob.pe](https://startup.proinnovate.gob.pe)
+- **Sri Lanka, ICTA Spiralation:** up to LKR 1.5M for Sri Lankan-registered tech startups under three years old. Latest cohort page found is 2022. [icta.lk](https://www.icta.lk)
+
+## Checked, nothing reliable
+
+Countries and programmes searched on official sites where no confirmed, open, foreign-accessible grant turned up. Listed so the gap is visible, not because the answer is final. A PR with a primary-source row is welcome.
+
+- **Indonesia:** Startup Studio Indonesia is mentoring, not money, and the pages found date from 2020 to 2022. No verifiable grant or foreign-founder route.
+- **Mexico:** The current federal efforts (Fondo de Innovacion Plan Mexico, Impulsora de Innovacion) are venture co-investment, not grants. The old INADEM grants no longer run.
+- **Lithuania:** Innovation Agency Lithuania calls (up to EUR 62,046.60 for ICT, EdTech and GameTech startups) are reported only via Startup Lithuania news items.
+- **Portugal:** Startup Voucher Innovate (graduates aged 18 to 29, monthly grants) and Vale Incubacao state no amounts in the pages found.
+- **Saudi Arabia:** Flat6Labs / SVC Startup Seed Fund (SAR 750K to 1.5M, from a 2022 report) and the Monsha'at FinTech Accelerator financing grant (no amount stated) are not open to a foreign-run startup without a Saudi partner.
+- **Egypt:** ITIDA's Start IT incubation (EGP 480K) and the accelerator are for Egyptian teams or Egypt-registered startups; the accelerator page requires Egyptian nationals.
+- **Ghana:** The GEA SME grant (up to USD 50K) needs at least 51% Ghanaian ownership.
+- **Kenya:** No startup grant terms found for foreign founders. Konza Technopolis offers investor incentives, not grants.
+- **Nigeria:** The Startup Act gives tax incentives to labelled startups and creates a Startup Investment Seed Fund, but no per-startup grant amount is stated.
+- **Greece:** The Elevate Greece registry and Hellenic Development Bank run proof-of-concept challenges (EUR 20K to 40K in 2021 to 2022) and an angel tax deduction. No current open grant confirmed. The Digital Nomad visa is residence only.
+- **Hungary:** Startup money flows through incubators (Startup Factory, HUF 5 billion) and the 2023 Startup University Program (up to HUF 20M). Nothing open and direct to a foreign founder was found.
+- **Bulgaria:** The Fund of Funds invests through private fund managers (EUR 25K to 1M per startup, equity). No direct grant for foreign founders found.
+- **Ukraine:** Ukrainian Startup Fund grants (USD 25K pre-seed, USD 50K seed) and Diia grants are for Ukrainian companies operating in Ukraine. Foreign-founder eligibility is not stated.
+- **Bahrain:** Tamkeen programmes require Bahraini nationals or Bahraini staff. The EDB gives advisory support and 100% foreign ownership, not grants.
+- **Jordan:** MoDEE's Jahez grants (up to USD 10K) require Jordanian startups.
+- **Argentina:** Fondo Semilla is an interest-free honour loan of ARS 250,000 for citizens or permanent residents (page is old). FONARSEC subsidies go to partner institutions with Argentine fiscal domicile, not to individual founders.
+- **Sri Lanka:** ICTA's Spiralation seed grant (up to LKR 1.5M) is for Sri Lankan-registered companies, and the latest cohort page found is 2022. The EDB Erambuma scheme is a loan for citizens under 35. The Investor Visa needs USD 100,000, and there is no confirmed startup visa.
+- **Oman:** The Riyada Entrepreneurship Card and incubator support are for Omani-owned companies. Future Fund Oman is a state investment fund, not a grant, and no ticket sizes were found.
+- **Nepal:** The Ministry of Industry's startup programme is a loan scheme and no grant amounts or foreign-founder rules were found. Foreign investment needs NPR 20M (about USD 150,000) unless IT-sector automatic-route rules apply.
 
 ## Application hygiene
 
